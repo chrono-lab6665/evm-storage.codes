@@ -433,7 +433,7 @@ export default function UploadWizardButton({
                 onValueChange={setCompilerVersion}
                 value={compilerVersion}
               >
-                <SelectTrigger className="w-full text-green-500 border-green-500 data-[placeholder]:text-green-500/50">
+                <SelectTrigger className="w-full text-green-500 border-green-500 data-[placeholder]:text-green-500/50 cursor-pointer">
                   <SelectValue placeholder="Select Version" />
                 </SelectTrigger>
                 <SelectContent
